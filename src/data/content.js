@@ -40,6 +40,14 @@ export const FEATURES = [
     points: ['One-click Clear Cache & Logs', 'Auto-clear Off / Every 1 week / Every 1 month', 'Keeps settings.json, agents & contacts safe'],
   },
   {
+    id: 'security',
+    badge: 'Security',
+    accent: 'emerald',
+    title: 'Download Safety Guard (Antivirus)',
+    desc: 'Monitors your Downloads folder automatically using Windows Defender and catches disguised double-extension files (e.g. .pdf.exe) before you open them.',
+    points: ['Auto-scans new downloads in real time', 'Instant alert for viruses, trojans & malware', 'One-click delete option right from Alisha'],
+  },
+  {
     id: 'ui',
     badge: 'Experience',
     accent: 'slate',
