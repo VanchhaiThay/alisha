@@ -48,6 +48,13 @@ const ICONS = {
       <polyline points="9 12 11 14 15 10" />
     </svg>
   ),
+  hologram: (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z" />
+      <path d="M19 3v4M21 5h-4" />
+      <path d="M5 17v4M7 19H3" />
+    </svg>
+  ),
   ui: (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
       <rect x="3" y="3" width="18" height="18" rx="3" />
